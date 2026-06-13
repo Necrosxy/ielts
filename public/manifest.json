@@ -1,0 +1,13 @@
+{
+  "name": "Learn IELTS - 雅思学习助手",
+  "short_name": "Learn IELTS",
+  "description": "全方位雅思备考工具，包含词汇、阅读、听力、写作和口语练习",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#6366f1",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
